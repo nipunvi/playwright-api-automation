@@ -1,0 +1,20 @@
+{
+    "CreateAnObject_Data": {
+                    "name": "Apple Iphone 17 Pro Max",
+                    "data": {
+                        "year": 2025,
+                        "price": 1200.99,
+                        "Memory capacity": "1 TB",
+                        "color": "Black"
+                        }
+                },
+    "UpdateAnObject_Data" : {
+                    "name": "Apple Iphone 17 Pro",
+                    "data": {
+                        "year": 2025,
+                        "price": 1100.99,
+                        "Memory capacity": "512 GB",
+                        "color": "Orange"
+                        }
+                }
+}
